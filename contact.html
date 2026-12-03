@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | DOHPartem</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+  <link rel="icon" type="image/png" href="files/favicon.png">
+</head>
+<body class="contact-page">
+  <header class="site-header" id="top" tabindex="-1">
+    <a class="brand" href="index.html">
+      <img src="files/dohplogo.png" alt="DOHPartem">
+      <span>Portfolio</span>
+    </a>
+<button
+  class="menu-toggle"
+  type="button"
+  aria-controls="main-nav"
+  aria-expanded="false"
+  aria-label="Open menu"
+>
+  <span class="menu-icon" aria-hidden="true">
+    <span></span>
+    <span></span>
+    <span></span>
+  </span>
+</button>
+    <nav class="site-nav" id="main-nav" aria-label="Main navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="original-paintings.html">Original Paintings</a></li>
+        <li><a href="prints.html">Prints</a></li>
+        <li><a href="behind-dohpartem.html">Behind DOHPartem</a></li>
+        <li><a href="contact.html" aria-current="page">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="contact-hero">
+      <h1><span>Let’s talk!</span></h1>
+    </section>
+
+    <section class="contact-panel" aria-labelledby="contact-title">
+      <div class="contact-details">
+        <h2 id="contact-title">Get in touch.</h2>
+
+        <p>Send a dove, write a letter or just fill out this contact form.</p>
+        <p>I look forward to creating something extraordinary together!</p>
+
+        <div class="contact-links">
+          <div>
+            <strong>Email</strong>
+            <a href="mailto:dohpartem@hotmail.com">dohpartem@hotmail.com</a>
+          </div>
+
+          <div>
+  <strong>Social</strong>
+
+  <div class="contact-socials">
+    <a
+      href="https://www.instagram.com/dohpartem/"
+      target="_blank"
+      rel="noopener"
+      aria-label="DOHPartem on Instagram"
+    >
+      <img src="files/instagramlogo.png" alt="">
+    </a>
+
+    <a
+      href="https://www.instagram.com/dohpartem/"
+      target="_blank"
+      rel="noopener"
+      aria-label="Facebook icon, opens DOHPartem on Instagram"
+    >
+      <img src="files/facebooklogo.png" alt="">
+    </a>
+  </div>
+</div>
+        </div>
+      </div>
+
+      <div class="contact-form-panel">
+        <p>
+          Interested in an original painting, a poster, a commission or just
+          want to say hi? I’d love to hear from you.
+        </p>
+
+        <form
+          class="contact-form"
+          action="mailto:dohpartem@hotmail.com"
+          method="post"
+          enctype="text/plain"
+        >
+          <label for="contact-name">Name</label>
+          <input
+            id="contact-name"
+            name="name"
+            type="text"
+            placeholder="Name"
+            autocomplete="name"
+            required
+          >
+
+          <label for="contact-email">Email</label>
+          <input
+            id="contact-email"
+            name="email"
+            type="email"
+            placeholder="Email"
+            autocomplete="email"
+            required
+          >
+
+          <label for="contact-message">Message</label>
+          <textarea
+            id="contact-message"
+            name="message"
+            placeholder="Message"
+            rows="7"
+            required
+          ></textarea>
+
+          <button type="submit" aria-describedby="contact-form-note">Send</button>
+          <small id="contact-form-note">Opens a draft in your email app.</small>
+        </form>
+      </div>
+    </section>
+
+    <div class="contact-gallery">
+      <img
+        src="files/contact1.png"
+        alt="Detail of a painted face with closed eyes and pink lips"
+        loading="lazy"
+      >
+      <img
+        src="files/contact2.png"
+        alt="Detail of a painting with a candle and a blue polka-dot dress"
+        loading="lazy"
+      >
+      <img
+        src="files/contact3.png"
+        alt="Painted portrait in profile against a black background"
+        loading="lazy"
+      >
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-footer-inner">
+      <a class="brand footer-brand" href="#top">
+        <img src="files/dohplogo.png" alt="DOHPartem">
+        <span>Portfolio</span>
+      </a>
+
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="original-paintings.html">Original Paintings</a></li>
+          <li><a href="prints.html">Prints</a></li>
+          <li><a href="behind-dohpartem.html">Behind DOHPartem</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
